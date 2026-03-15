@@ -111,8 +111,10 @@ Top Category	Face Makeup
 Top Store	cosmo
 Top Age Group	36-45
 Promotion Impact	+16.4% sales
-👩‍💻 About the Author
-Lubanah Younes
+👩‍💻 About the ## Author
+
+Lubanah Younes 081227
+
 Data Scientist with 4+ years experience in the cosmetics industry, specializing in:
 
 Sales analytics and business intelligence
